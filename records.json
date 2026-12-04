@@ -38209,5 +38209,83 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Coffee shop vlog",
+    "difficulty": "B2",
+    "videos": [
+      {
+        "video_id": "R2KNh-VeTcM",
+        "title": "Community SHUTS DOWN Coffee Shop as Co-Owner&#39;s Job Goes Public",
+        "url": "https://www.youtube.com/watch?v=R2KNh-VeTcM",
+        "target_level": "B2",
+        "actual_level": "B2",
+        "from_whitelist": false,
+        "summary": "视频讲述了芝加哥一家受欢迎的拉美裔咖啡店因为联合老板被曝出是移民局（ICE）官员而引发争议。咖啡店员工和老板随后关闭店铺并发表声明，试图平息风波并撇清关系。然而，这种行为引发了社区的强烈批评，认为他们背叛了移民群体。",
+        "cards": "stand in solidarity\n---\n--\n与……站在一起，团结一致\nWe stand in solidarity with the community.\n我们与社区团结一致。\n\nsave face\n---\n--\n挽回面子，保全面子\nShe is trying to save face after the controversy.\n她在争议发生后试图挽回面子。\n\nrub salt in the wound\n---\n--\n在伤口上撒盐，雪上加霜\nDoing that is like rubbing salt in the wound for the local community.\n这样做对当地社区来说就像是在伤口上撒盐。\n\ngo viral\n---\n--\n走红，在网络上迅速传播\nThe video went viral across social media platforms.\n这段视频在各大社交媒体平台上迅速走红。\n\npull the ladder up behind them\n---\n--\n过河拆桥，自私自利（比喻自己成功后切断后来者的通道）\nSome second-generation immigrants are pulling the ladder up behind them.\n一些第二代移民正在过河拆桥。",
+        "pronunciation": [
+          {
+            "word": "stand in solidarity",
+            "phonetic": "/stænd ɪn ˌsɒlɪˈdæləti/",
+            "description": "注意 solidarity 的重音在第三音节 da 上，不要读错。"
+          },
+          {
+            "word": "save face",
+            "phonetic": "/seɪv feɪs/",
+            "description": "连读时 save 的 e 发音较轻，直接过渡到 face。"
+          },
+          {
+            "word": "rub salt in the wound",
+            "phonetic": "/rʌb sɔːlt ɪn ðə wuːnd/",
+            "description": "wound 发音是 /wuːnd/，注意不是 /waʊnd/。"
+          },
+          {
+            "word": "go viral",
+            "phonetic": "/ɡəʊ ˈvaɪrəl/",
+            "description": "viral 的 i 发长音 /aɪ/。"
+          },
+          {
+            "word": "pull the ladder up",
+            "phonetic": "/pʊl ðə ˈlædər ʌp/",
+            "description": "连读时 up 和前面连起来，注意 ladder 的美式卷舌音。"
+          }
+        ],
+        "sentences": [
+          [
+            "This story is nuts.",
+            "这个故事太疯狂了。"
+          ],
+          [
+            "She is trying to save face.",
+            "她在试图挽回面子。"
+          ],
+          [
+            "That's just the bare minimum.",
+            "那仅仅是最低要求。"
+          ],
+          [
+            "I think this business will close.",
+            "我认为这家生意会倒闭。"
+          ],
+          [
+            "The Chicago community has been loud.",
+            "芝加哥社区发出了很大的声音。"
+          ]
+        ],
+        "grammar": [
+          [
+            "Once the word got out",
+            "\"Once\" 作连词引导时间状语从句，意“一旦……就……”",
+            "Once the word got out, Jackie posted the following statement."
+          ],
+          [
+            "The fact that...",
+            "“The fact that”引导同位语从句，用来解释说明主语",
+            "The fact that these two took advantage of the community is heartbreaking."
+          ]
+        ]
+      }
+    ]
   }
 ]
