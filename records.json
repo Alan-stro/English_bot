@@ -39042,5 +39042,156 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "Fixing a leaky faucet",
+    "difficulty": "B2",
+    "videos": [
+      {
+        "video_id": "dyx5VgsVM6A",
+        "title": "Kitchen Faucet Leaks at the base. Easy Fix!",
+        "url": "https://www.youtube.com/watch?v=dyx5VgsVM6A",
+        "target_level": "B2",
+        "actual_level": "B2",
+        "from_whitelist": false,
+        "summary": "本视频详细演示了如何修理一个漏水的水龙头。博主首先关闭水源，备好工具，拆卸手柄和固定环。接着，他取下旧的O型圈，涂抹管道润滑脂，并换上新的O型圈。最后，他重新组装所有部件并开水测试，成功解决了水龙头漏水问题。",
+        "cards": "turn off\n---\n--\n关闭，关掉\nMake sure to turn off the water supply before starting any plumbing work.\n在开始任何水管工作之前，请确保关掉水源。\n\n--\n---\nwrench\n--\n扳手\nYou will need a wrench and an Allen wrench to loosen the faucet components.\n你需要一把扳手和一把内六角扳手来拧松水龙头部件。\n\n--\n---\nO-ring\n--\nO型圈，密封圈\nLeaking around the collar usually means you need to replace the O-rings inside the faucet.\n水龙头颈部漏水通常意味着你需要更换内部的O型圈。\n\n--\n---\nplumber's grease\n--\n管道润滑脂，硅脂\nApplying plumber's grease helps the seals last longer and makes the faucet swivel smoothly.\n涂抹管道润滑脂有助于延长密封件的使用寿命，并使水龙头转动更顺畅。\n\n--\n---\nset screw\n--\n定位螺丝，紧定螺丝\nLoosen the set screw inside the handle using an Allen wrench to remove the handle.\n用内六角扳手拧松手柄内部的定位螺丝以取下手柄。\n\n--\n---\nswivel\n--\n旋转，转动\nThe faucet spout should swivel back and forth smoothly after the repair.\n修理后，水龙头出水管应该能够顺畅地左右旋转。\n\n--\n---\nsnug up\n--\n旋紧，拧紧\nUse the wrench to snug up the retaining ring so it doesn't come loose.\n用扳手把固定环拧紧，以免它松脱。",
+        "pronunciation": [
+          {
+            "word": "turn off",
+            "phonetic": "/tɜːn ɒf/",
+            "description": "\"turn\" 发音时舌头卷起，\"off\" 的 o 发短音，注意连读。"
+          },
+          {
+            "word": "wrench",
+            "phonetic": "/rentʃ/",
+            "description": "字母 e 发短音，结尾的 -tch 发清晰的 /tʃ/ 音。"
+          },
+          {
+            "word": "O-ring",
+            "phonetic": "/ˈəʊ rɪŋ/",
+            "description": "前面的 O 发长音 /əʊ/，-ring 发鼻音 /ŋ/。"
+          },
+          {
+            "word": "plumber's grease",
+            "phonetic": "/ˈplʌməz ɡriːs/",
+            "description": "注意 plumber 中的 b 是不发音的，grease 中的 s 发 /s/ 音。"
+          },
+          {
+            "word": "set screw",
+            "phonetic": "/set skruː/",
+            "description": "\"set\" 发短音，\"screw\" 注意 sc 的组合发音。"
+          },
+          {
+            "word": "swivel",
+            "phonetic": "/ˈswɪvl/",
+            "description": "重音在第一个音节，v 发音时上齿咬住下唇。"
+          },
+          {
+            "word": "snug up",
+            "phonetic": "/snʌɡ ʌp/",
+            "description": "注意短音 u 的发音，两词之间有连读。"
+          }
+        ],
+        "sentences": [
+          [
+            "First thing you're going to want to do when you get started is turn off the water.",
+            "开始动手时你要做的第一件事就是把水关掉。"
+          ],
+          [
+            "Some people don't use the silicone grease, but I would recommend it.",
+            "有些人不使用硅脂，但我建议使用。"
+          ],
+          [
+            "You want to check your cartridge.",
+            "你需要检查一下阀芯。"
+          ],
+          [
+            "That's how you change out your O-rings and stop the faucet from leaking down here at the base.",
+            "这就是你如何更换O型圈并防止水龙头底部漏水的方法。"
+          ]
+        ],
+        "grammar": [
+          [
+            "be going to",
+            "表示计划或即将发生的动作",
+            "First thing you're going to want to do when you get started is turn off the water."
+          ],
+          [
+            "imperative sentence",
+            "祈使句，用于给出指令或建议",
+            "Make sure to turn off the water supply before starting."
+          ]
+        ]
+      },
+      {
+        "video_id": "iTGO5rNbCxg",
+        "title": "🔥🔥This technique was taught to me by a GENIUS plumber  HOW to fix a faucet cartridge with your own",
+        "url": "https://www.youtube.com/watch?v=iTGO5rNbCxg",
+        "target_level": "B2",
+        "actual_level": "B2",
+        "from_whitelist": false,
+        "summary": "本视频详细演示了如何在家中自己修理和维护水龙头的水封阀。作者通过步骤分解，展示了拆卸、清洁污垢、添加润滑油以及重新组装阀门的整个过程。视频旨在向观众传授实用的家居维修技巧，帮助大家轻松解决水龙头漏水或操作不畅的问题。",
+        "cards": "water seal valve\n---\n--\n水封阀；水阀\nReplacing the water seal valve can stop the leak.\n更换水封阀可以停止漏水。\n\n--\n---\nregulate the flow\n--\n调节流量\nThis component regulates the flow of hot and cold water.\n这个部件用来调节冷热水流量。\n\n--\n---\nregularly service\n--\n定期维护\nIt is important to regularly service such devices.\n定期维护这类设备非常重要。\n\n--\n---\navoid problems\n--\n避免问题\nRegular maintenance helps avoid problems with their operation.\n定期维护有助于避免操作故障。\n\n--\n---\noperate smoothly\n--\n运行顺畅\nLubricating the parts helps the valve operate smoothly.\n润滑零部件有助于阀门顺畅运行。\n\n--\n---\nfix problems yourself\n--\n自己解决问题\nYou can easily fix your water seal valve problems yourself.\n你可以轻松自己解决水封阀的问题。",
+        "pronunciation": [
+          {
+            "word": "water seal valve",
+            "phonetic": "/ˈwɔːtər siːl vælv/",
+            "description": "注意 water 的美式发音和 valve 的浊化。"
+          },
+          {
+            "word": "regulate the flow",
+            "phonetic": "/ˈreɡjuleɪt ðə floʊ/",
+            "description": "flow 发音要饱满，注意元音口型。"
+          },
+          {
+            "word": "regularly service",
+            "phonetic": "/ˈreɡjʊlərli ˈsɜːrvɪs/",
+            "description": "regularly 容易多读音节，注意弱读。"
+          },
+          {
+            "word": "avoid problems",
+            "phonetic": "/əˈvɔɪd ˈprɑːbləmz/",
+            "description": "avoid 的 v 音要咬唇。"
+          },
+          {
+            "word": "operate smoothly",
+            "phonetic": "/ˈɑːpəreɪt ˈsmuːðli/",
+            "description": "smoothly 的 th 音需要咬舌头。"
+          }
+        ],
+        "sentences": [
+          [
+            "Today I will share with you an easy way to repair a water seal valve.",
+            "今天我将与大家分享一种修理水封阀的简单方法。"
+          ],
+          [
+            "In the video you will see how the water seal valve works.",
+            "在视频中，你将看到水封阀是如何工作的。"
+          ],
+          [
+            "Remember that it is important to regularly service such devices.",
+            "记住，定期维护此类设备非常重要。"
+          ],
+          [
+            "Follow my instructions and you can easily fix your water seal valve problems yourself.",
+            "按照我的说明，你可以轻松自己解决水封阀的问题。"
+          ]
+        ],
+        "grammar": [
+          [
+            "it is important to do",
+            "用 it 作形式主语，真正的主语是不定式短语",
+            "Remember that it is important to regularly service such devices."
+          ],
+          [
+            "so that...",
+            "引导目的状语从句，表示“以便于……”",
+            "I will show you how to lubricate the valve parts so that it operates smoothly."
+          ]
+        ]
+      }
+    ]
   }
 ]
