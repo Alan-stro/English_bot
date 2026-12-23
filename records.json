@@ -40854,5 +40854,164 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Car dealership negotiation tips",
+    "difficulty": "B2",
+    "videos": [
+      {
+        "video_id": "Ssl8QQTFAg4",
+        "title": "Don&#39;t Buy a Car Until You Watch THIS Video | How to Negotiate in 2025",
+        "url": "https://www.youtube.com/watch?v=Ssl8QQTFAg4",
+        "target_level": "B2",
+        "actual_level": "B2",
+        "from_whitelist": false,
+        "summary": "视频模拟了一位拥有 43 年经验的前汽车销售员雷（Ray）致电两家不同的福特车行，以消费者的身份咨询同一款 2024 款福特 F-150 跨界皮卡的底价。雷通过对比不同车行的“出门价”（out-the-door price）以及各种附加费用，展示了购车谈判中的核心技巧和避坑策略。最终，其中一家车行给出了更透明且便宜 3,000 美元的报价，赢得了雷的青睐。",
+        "cards": "out-the-door price\n---\n--\n出门价（指包含所有税费、手续费后的最终购车总价）\nThe customer is asking for the best out-the-door price on a Ford F-150.\n这位顾客正在询问福特 F-150 的最佳出门价。\n\nmsrp\n---\n--\n建议零售价（Manufacturer's Suggested Retail Price）\nThe MSRP for this 2024 Ford F-150 is $61,595.\n这款 2024 款福特 F-150 的建议零售价是 61,595 美元。\n\ndoc fee\n---\n--\n文件费/档案处理费（汽车经销商收取的行政管理费）\nEvery dealership in the state charges a doc fee of $799.\n该州的所有车行都收取 799 美元的文件费。\n\ntrade-in\n---\n--\n置换车辆（将旧车折价抵扣新车车款）\nDo you happen to have a trade-in vehicle you'd like to sell?\n你碰巧有想要出售的置换车辆吗？\n\napples to apples\n---\n--\n同类对比（进行公平、同等条件的比较）\nRay wants to compare apples to apples when looking at different dealerships.\n雷在比较不同车行时希望能进行同等条件的公平对比。\n\nbottom-line\n---\n--\n最终底线、最终结果\nI need that bottom-line number because that's what I need to compare.\n我需要那个最终的底线数字，因为那是我用来进行比较的依据。\n\nincentive\n---\n--\n优惠政策、激励措施\nThe dealership offers factory incentives and a dealer discount on the truck.\n这家车行为这款卡车提供厂家优惠和经销商折扣。",
+        "pronunciation": [
+          {
+            "word": "out-the-door price",
+            "phonetic": "/ˌaʊt ðə ˈdɔːr praɪs/",
+            "description": "注意连读，out-the-door 的 t 可以弱化，door 的 r 音要卷舌。"
+          },
+          {
+            "word": "msrp",
+            "phonetic": "/ˌɛm ɛs ˈɑːr piː/",
+            "description": "四个字母要清晰发音，重音在最后的 piː。"
+          },
+          {
+            "word": "doc fee",
+            "phonetic": "/dɑːk fiː/",
+            "description": "两个词分明，doc 的短 o 音要饱满。"
+          },
+          {
+            "word": "trade-in",
+            "phonetic": "/ˈtreɪd ɪn/",
+            "description": "注意 trade 的双元音 eɪ 和 in 的连读。"
+          },
+          {
+            "word": "apples to apples",
+            "phonetic": "/ˈæpəlz tuː ˈæpəlz/",
+            "description": "连读时 to 弱化为 /tə/，注意复数 s 的发音。"
+          },
+          {
+            "word": "bottom-line",
+            "phonetic": "/ˈbɑːtəm laɪn/",
+            "description": "重音在第一个音节 bottom，t 发闪音 /d/。"
+          },
+          {
+            "word": "incentive",
+            "phonetic": "/ɪnˈsɛntɪv/",
+            "description": "重音在第二个音节 cen，注意 c 发 /s/ 的音。"
+          }
+        ],
+        "sentences": [
+          [
+            "Let us help you get the best price without ever stepping foot in a car dealership.",
+            "让我们帮你在不踏入汽车车行的情况下获得最佳价格。"
+          ],
+          [
+            "I promise my wife we're not going car shopping until we have numbers at hand.",
+            "我向我太太保证，在我们拿到具体数字之前我们不会去买车。"
+          ],
+          [
+            "The only thing I'm interested in is what the out-the-door price is going to be.",
+            "我唯一感兴趣的是最后的出门价会是多少。"
+          ],
+          [
+            "Assuming that we do a lot of this via the internet, how much time am I looking at spending at the dealership?",
+            "假设我们大部分是通过网络沟通，我需要在车行花多少时间？"
+          ],
+          [
+            "I know you're shopping us around as well and talking to other dealerships.",
+            "我知道你也在货比三家，和其他车行在沟通。"
+          ]
+        ],
+        "grammar": [
+          [
+            "without + V-ing",
+            "介词 without 后接动名词表示伴随或否定条件",
+            "Without ever stepping foot in a car dealership, you can get the best price."
+          ],
+          [
+            "Once + 过去分词/从句",
+            "表示“一旦……就……”的条件状语从句简化结构",
+            "Once we've established that out-the-door price, we can move forward."
+          ]
+        ]
+      },
+      {
+        "video_id": "UlWNkuQEmJw",
+        "title": "How to Buy a Car LIKE A PRO in 2024/2025 | Former Dealer Explains",
+        "url": "https://www.youtube.com/watch?v=UlWNkuQEmJw",
+        "target_level": "B2",
+        "actual_level": "B2",
+        "from_whitelist": false,
+        "summary": "本视频模拟了一场真实的买车谈判过程，车评人通过角色扮演展示了购车时的核心谈判技巧，强调买车时应重点关注包含所有税费的“出门价”而非单纯的月供。随后视频还探讨了如何通过数据删除服务保护个人隐私，避免信息被数据经纪商滥用。整个视频兼具实用购车干货与网络安全意识提升。",
+        "cards": "out-the-door price\n---\n--\n出门价（包含车辆售价、税费、上牌费等所有费用的最终总价）\nThe out-the-door price includes all taxes, registration fees, and the MSRP.\n出门价包括所有税费、登记费和厂商建议零售价。\n\nmarket day supply\n---\n--\n市场日供应量（指按当前销售速度，现有库存需要几天才能卖完）\nThe dealer said they have a ten-day market supply for this RAV4 model.\n经销商说这款RAV4车型目前只有10天的市场日供应量。\n\nno-smoking mirror\n---\n--\n虚假的表象、烟雾弹（比喻用来迷惑人、掩盖真相的假象）\nDon't fall for that excuse; it's just a no-smoking mirror.\n别被那个借口迷惑了，这纯粹是个烟雾弹。\n\ndoc fee\n---\n--\n文件处理费（车行收取的文书处理行政费用）\nThe dealership charges a non-negotiable doc fee of nine hundred dollars.\n车行收取九百元不可议价的文件处理费。\n\npre-approval\n---\n--\n预先批准（贷款预审通过）\nI secured a pre-approval from my credit union before visiting the dealership.\n我在去车行之前就从信用合作社拿到了贷款预审批准。\n\nbroker\n---\n--\n经纪人、中间人（这里指代出售个人隐私数据的网络数据经纪公司）\nData brokers sell your personal information to marketers and scammers.\n数据经纪商将你的个人信息出售给营销人员和骗子。",
+        "pronunciation": [
+          {
+            "word": "out-the-door price",
+            "phonetic": "/ˌaʊt ðə ˈdɔːr praɪs/",
+            "description": "连读较多，out-the-door 连音时 t 弱化，price 的 i 发音要饱满。"
+          },
+          {
+            "word": "market day supply",
+            "phonetic": "/ˈmɑːrkɪt deɪ səˈplaɪ/",
+            "description": "market 的 t 可以弱化，supply 的 s 和 p 要清晰。"
+          },
+          {
+            "word": "doc fee",
+            "phonetic": "/dɑːk fiː/",
+            "description": "简单词组合，注意 doc 的短 o 发音和 fee 的长 e。"
+          },
+          {
+            "word": "pre-approval",
+            "phonetic": "/ˌpriː əˈpruːvl/",
+            "description": "pre 和 approval 之间注意连读，approval 的 prooval 音节要圆润。"
+          },
+          {
+            "word": "broker",
+            "phonetic": "/ˈbroʊkər/",
+            "description": "词首 br 组合发音要连贯，尾音 r 发卷舌音。"
+          }
+        ],
+        "sentences": [
+          [
+            "How can I help you?",
+            "请问有什么我可以帮您的吗？"
+          ],
+          [
+            "I don't need a test drive; I know I want the car as long as the price is right.",
+            "我不需要试驾；只要价格合适，我知道我就想要这辆车。"
+          ],
+          [
+            "Let's just say an MSRP that you're suggesting is somewhere between fifteen hundred and two thousand dollars away from me.",
+            "我们不妨这么说，你建议的厂商建议零售价和我心里预期的优惠幅度还差一千五到两千美元。"
+          ],
+          [
+            "You're telling me that if I go back there and I can get another five hundred dollars off, you're taking this home right now?",
+            "你是说如果我回去能再多砍五百美元，你现在就把这辆车开回家？"
+          ],
+          [
+            "We have a special offer for our CarEdge community.",
+            "我们为CarEdge社群的成员提供了一项特别优惠。"
+          ]
+        ],
+        "grammar": [
+          [
+            "as long as",
+            "表示条件，意为“只要……就……”",
+            "I know I want the car as long as the price is right."
+          ],
+          [
+            "even though",
+            "表示让步，意为“尽管，即使”",
+            "Even though we've added in the window tint and protection packages for free, we're still about a thousand dollars apart."
+          ]
+        ]
+      }
+    ]
   }
 ]
