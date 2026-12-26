@@ -41149,5 +41149,151 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "Apartment hunting red flags",
+    "difficulty": "B2",
+    "videos": [
+      {
+        "video_id": "AiWPFwGNB3w",
+        "title": "Top 20 Questions to Ask When Touring an Apartment",
+        "url": "https://www.youtube.com/watch?v=AiWPFwGNB3w",
+        "target_level": "B2",
+        "actual_level": "B2",
+        "from_whitelist": false,
+        "summary": "本视频由两位生活博主分享了在看房和租房时必须向房东或物业询问的20个关键问题。内容涵盖入住要求、租金与押金、水电费、宠物政策、违约处罚等方方面面。旨在帮助初次独立租房的年轻人少走弯路，避免潜在的财务和法律风险。节目最后还附赠了实用的看房问题清单，方便观众对照使用。",
+        "cards": "common sense\n---\n--\n常识\nKnowing what's required to move in might seem like common sense, but it's important to ask when touring an apartment.\n知道入住需要什么看起来像常识，但在看公寓时问一下很重要。\n\n--\n---\nvacancy\n--\n空房，空缺\nThe property might not have any current availability, so they could show you apartments based on future vacancies.\n该物业可能目前没有空房，因此他们可能会根据未来的空房情况带你参观公寓。\n\n--\n---\nups and downs\n--\n起起落落，波折\nRenter's insurance protects you against unexpected ups and downs like break-ins or property damage.\n租客保险可以保护你免受诸如入室盗窃或财产损失等意外波折的影响。\n\n--\n---\nsublet\n--\n转租\nIn some cases, landlords will let you sublet to a new tenant for the remainder of your lease.\n在某些情况下，房东会允许你在剩余的租期内将房屋转租给新租客。\n\n--\n---\nbreak a lease\n--\n违约退租，提前解约\nKnowing what happens if you need to break a lease will help you decide the length of the lease you should get.\n了解如果你需要提前解约会发生什么，将有助于你决定应该签多长时间的租约。\n\n--\n---\npet policy\n--\n宠物政策\nIf you have a furry friend, you're going to want to ask management what their pet policy is.\n如果你有一个毛茸茸的朋友，你会想问管理人员他们的宠物政策是什么。",
+        "pronunciation": [
+          {
+            "word": "common sense",
+            "phonetic": "/ˈkɑːmən sens/",
+            "description": "\"common\" 的 \"mm\" 连读，\"sense\" 的 \"se\" 发清辅音 /s/，注意不要把 \"sense\" 读成 \"since\"。"
+          },
+          {
+            "word": "vacancy",
+            "phonetic": "/ˈveɪkənsi/",
+            "description": "重音在第一个音节 \"va\"，\"ca\" 读 /kə/，注意不要把重音读在第二个音节。"
+          },
+          {
+            "word": "ups and downs",
+            "phonetic": "/ʌps ənd daʊns/",
+            "description": "\"ups and\" 连读成 /ʌpsənd/，\"downs\" 的结尾 \"s\" 要清晰发出。"
+          },
+          {
+            "word": "sublet",
+            "phonetic": "/ˈsʌblet/",
+            "description": "重音在第一个音节 \"sub\"，第二个音节 \"let\" 发短元音 /e/。"
+          },
+          {
+            "word": "break a lease",
+            "phonetic": "/breɪk ə liːs/",
+            "description": "\"break a\" 连读成 /breɪkə/，\"lease\" 的 \"ea\" 发长音 /iː/。"
+          },
+          {
+            "word": "pet policy",
+            "phonetic": "/pet ˈpɑːləsi/",
+            "description": "\"pet\" 结尾的 t 可以略读或轻读，\"policy\" 重音在第一个音节 \"po\"。"
+          }
+        ],
+        "sentences": [
+          [
+            "What's required to move in?",
+            "入住需要什么条件？"
+          ],
+          [
+            "How soon can I move in?",
+            "我最快什么时候可以入住？"
+          ],
+          [
+            "How often does rent go up and how much?",
+            "租金多久涨一次，涨多少？"
+          ],
+          [
+            "What's the parking situation like?",
+            "停车情况是怎样的？"
+          ]
+        ],
+        "grammar": [
+          [
+            "it's important to do sth",
+            "用 \"It is + adj. + to do\" 结构表达“做某事是……的”，常用于给出建议",
+            "It's important to ask if this requirement can be spread across roommates."
+          ],
+          [
+            "if-clause conditional",
+            "使用条件状语从句表达假设情况下的应对措施",
+            "If you're renting a house or duplex, it's pretty common for utilities not to be included."
+          ]
+        ]
+      },
+      {
+        "video_id": "ZGqAUGzrxbc",
+        "title": "How to Spot and Avoid Rentals Scams | Learn with Zillow",
+        "url": "https://www.youtube.com/watch?v=ZGqAUGzrxbc",
+        "target_level": "B2",
+        "actual_level": "B2",
+        "from_whitelist": false,
+        "summary": "本视频由Zillow的撰稿人Delaney Yeager主讲，旨在帮助租客识别和防范租房骗局。视频详细列举了八大租房诈骗红灯信号，包括价格好得离谱、强调紧急性、缺乏多平台验证、过早索取个人敏感信息、要求未看房先付钱等。最后，主讲人提醒租客相信直觉，如遇诈骗应及时向相关机构或平台举报。",
+        "cards": "too good to be true\n---\n--\n好得令人难以置信\nThat new listing looks too good to be true, so it might be a scam.\n那个新房源看起来好得难以置信，所以可能是一个骗局。\n\nscam radar\n---\n--\n诈骗雷达（对诈骗的敏感度/警惕性）\nSharpen your scam radar with these eight common rental scam red flags.\n通过这八个常见的租房诈骗红标志来提高你的诈骗雷达。\n\nurgency\n---\n--\n紧急；紧迫感\nThe listing stresses urgency, telling you to act now or regret it.\n房源强调了紧迫感，告诉你现在行动否则会后悔。\n\ntrust your gut\n---\n--\n凭直觉行事；相信直觉\nTrust your gut, my renters; if communication feels strange, move on.\n租客们，相信你们的直觉，如果沟通感觉不对劲就离开。\n\nred flag\n---\n--\n红灯信号；警示标志；危险信号\nKnowing these red flags can help you spot and avoid rental scams.\n了解这些警示标志可以帮你识别并避免租房骗局。",
+        "pronunciation": [
+          {
+            "word": "too good to be true",
+            "phonetic": "/tuː ɡʊd tuː biː truː/",
+            "description": "注意連讀：too good 中的 d 可以弱化，to be 中弱读为 /tə bi/。"
+          },
+          {
+            "word": "scam radar",
+            "phonetic": "/skæm ˈreɪdɑːr/",
+            "description": "radar 重音在第一个音节 /reɪ/，不要读成汉语拼音的 r-a-d-a-r。"
+          },
+          {
+            "word": "urgency",
+            "phonetic": "/ˈɜːrdʒənsi/",
+            "description": "重音在首音节 /ˈɜːr/，g 发 /dʒ/ 的音，注意不要读成 /ɡ/。"
+          },
+          {
+            "word": "trust your gut",
+            "phonetic": "/trʌst jʊr ɡʌt/",
+            "description": "口语中 trust your 经常连读为 /trʌstjər/ 或 /trʌstʃər/。"
+          },
+          {
+            "word": "red flag",
+            "phonetic": "/red flæɡ/",
+            "description": "两个词都是闭音节，发音要干净利落，不要拖泥带水。"
+          }
+        ],
+        "sentences": [
+          [
+            "Picture it: No clicking report spam five times a day.",
+            "想象一下：不需要一天点五次举报垃圾信息。"
+          ],
+          [
+            "If you come across a brand new listing that makes you involuntarily exclaim, \"There's no way!\"",
+            "如果你偶然看到一个新房源，让你忍不住惊呼“这不可能！”"
+          ],
+          [
+            "So if you're new to an area, do a little research on rentals in the area.",
+            "所以如果你对一个地区不熟悉，就对那里的租赁情况做点调查。"
+          ],
+          [
+            "Trust your gut, my renters.",
+            "租客们，相信你们的直觉。"
+          ]
+        ],
+        "grammar": [
+          [
+            "If-conditional (First Conditional)",
+            "用于表达真实或很可能发生的事情及其结果",
+            "If you can verify that this listing appears on many platforms, then you may have found a great space."
+          ],
+          [
+            "Gerund as subject",
+            "动名词短语作主语，谓语动词用单数",
+            "Requesting money before you've seen the property is a major red flag."
+          ]
+        ]
+      }
+    ]
   }
 ]
