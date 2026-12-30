@@ -41594,5 +41594,146 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "topic": "Self-checkout error resolution",
+    "difficulty": "B2",
+    "videos": [
+      {
+        "video_id": "HGaMucM8jN8",
+        "title": "Why Stores Are Quietly Getting Rid of Self-Checkout",
+        "url": "https://www.youtube.com/watch?v=HGaMucM8jN8",
+        "target_level": "B2",
+        "actual_level": "B2",
+        "from_whitelist": false,
+        "summary": "视频探讨了零售商近年来悄悄撤除或减少自助收银机（Otto）的现象。虽然机器人成本低且效率高，但由于消费者误扫、漏扫甚至故意偷窃等人为失误，导致商店实际损失惨重。研究表明，自助收银并没有真正取代人工，反而增加了门店的盗损和监管成本。",
+        "cards": "pull the plug on\n---\n--\n终止，拔掉……的插头\nDollar General pulled the plug on self-checkouts in thousands of stores.\n达元百货在数千家门店取消了自助收银。\n\nfed up\n---\n--\n受够了，厌烦的\nOne customer got so fed up that he reached over and scanned something himself.\n有个顾客实在受够了，便自己伸手去扫描了一件商品。\n\nring up\n---\n--\n结账，记录（销售额）\nThe clerk would run around and ring up everything for you.\n店员会跑来跑去为你挑选并结账。\n\nstep in\n---\n--\n介入，干预\nRhode Island became the first state to step in and regulate self-checkouts.\n罗德岛州成为第一个介入并规范自助收银的州。\n\non probation\n---\n--\n在试用期，受留用察看\nMost stores aren't throwing him out, they're putting him on probation.\n大多数商店并没有把机器人直接扔掉，而是让它们处于试用观察期。",
+        "pronunciation": [
+          {
+            "word": "pull the plug on",
+            "phonetic": "/pʊl ðə plʌɡ ɒn/",
+            "description": "连读时 \"pull the\" 弱读，\"plug on\" 需注意浊化和连读。"
+          },
+          {
+            "word": "fed up",
+            "phonetic": "/fɛd ʌp/",
+            "description": "注意 \"fed\" 和 \"up\" 之间的连读，不要断开。"
+          },
+          {
+            "word": "ring up",
+            "phonetic": "/rɪŋ ʌp/",
+            "description": "鼻音 /ŋ/ 要饱满，与后面的 \"up\" 连读。"
+          },
+          {
+            "word": "step in",
+            "phonetic": "/stɛp ɪn/",
+            "description": "\"step\" 的爆破音 /p/ 要轻发，与 \"in\" 连读。"
+          },
+          {
+            "word": "on probation",
+            "phonetic": "/ɒn prəˈbeɪʃən/",
+            "description": "重音在 \"ba\" 音节上，注意 /p/ 和 /r/ 的拼读。"
+          }
+        ],
+        "sentences": [
+          [
+            "You're not going to like who did.",
+            "你不会喜欢是谁干的。"
+          ],
+          [
+            "What if the customer does the running?",
+            "如果让顾客自己跑来跑去会怎么样？"
+          ],
+          [
+            "And nobody noticed that they had just taken over half of the clerk's job.",
+            "而且没有人注意到他们刚刚接管了店员一半的工作。"
+          ],
+          [
+            "It was a bill that said, if you scan it yourself, you get ten percent off.",
+            "那是一项法案，上面说如果你自己扫描，就可以打九折。"
+          ]
+        ],
+        "grammar": [
+          [
+            "What if...",
+            "用于提出假设或提出建议（如果……会怎么样？），生动且口语化。",
+            "What if the customer does the running?"
+          ],
+          [
+            "Not so fast",
+            "用于打断对方或提醒不要急于下结论，是非常地道的口语习惯。",
+            "Not so fast. In June 2026, researchers published a study..."
+          ]
+        ]
+      },
+      {
+        "video_id": "EEHChuj6pMg",
+        "title": "WooCommerce Checkout Not Working? Check It in This Order (2026)",
+        "url": "https://www.youtube.com/watch?v=EEHChuj6pMg",
+        "target_level": "B2",
+        "actual_level": "B2",
+        "from_whitelist": false,
+        "summary": "本视频针对 WooCommerce 结账功能故障，提供了一套系统且高效的排查指南。视频建议按顺序依次检查：顾客端显示、支付设置、网关日志、近期更改以及缓存问题。最后强调在测试环境（Staging）中排查插件冲突，帮助站长快速定位并解决结账失败的问题。",
+        "cards": "checkout\n---\n--\n结账，结账页面\nAlways test your WooCommerce checkout after making any changes.\n每次做任何更改后，务必测试你的 WooCommerce 结账功能。\n\npayment gateway\n---\n--\n支付网关\nThe error was recorded in the payment gateway log file.\n错误被记录在支付网关日志文件中。\n\nstaging copy\n---\n--\n测试副本（网站）\nNever test updates on your live site; always use a staging copy.\n千万不要在正式网站上测试更新，始终使用测试副本。\n\ncaching plugin\n---\n--\n缓存插件\nCheck your caching plugin if the checkout page is showing outdated information.\n如果结账页面显示过时的信息，请检查你的缓存插件。\n\nplugin conflict\n---\n--\n插件冲突\nA plugin conflict is one of the main reasons checkout stops working.\n插件冲突是结账功能失效的主要原因之一。",
+        "pronunciation": [
+          {
+            "word": "checkout",
+            "phonetic": "/ˈtʃek.aʊt/",
+            "description": "注意重音在第一个音节上，尾音 /t/ 要清晰轻声发出。"
+          },
+          {
+            "word": "payment gateway",
+            "phonetic": "/ˈpeɪ.mənt ˈɡeɪt.weɪ/",
+            "description": "两个词中间要自然连读，注意 gateway 的 a-e 发双元音 /eɪ/。"
+          },
+          {
+            "word": "staging copy",
+            "phonetic": "/ˈsteɪ.dɪŋ ˈkɒp.i/",
+            "description": "注意 staging 的 -ing 后鼻音要饱满，copy 的 o 发长音 /ɒ/。"
+          },
+          {
+            "word": "caching plugin",
+            "phonetic": "/ˈkæʃ.ɪŋ ˈplʌɡ.ɪn/",
+            "description": "caching 的 ch 发 /tʃ/ 音，plugin 的 u 发短元音 /ʌ/。"
+          },
+          {
+            "word": "plugin conflict",
+            "phonetic": "/ˈplʌɡ.ɪn ˈkɒn.flɪkt/",
+            "description": "注意 conflict 的重音在前一个音节 /kɒn/ 上。"
+          }
+        ],
+        "sentences": [
+          [
+            "Don't touch your theme yet.",
+            "先别急着动你的主题。"
+          ],
+          [
+            "Match what you see to where you start.",
+            "将你看到的现象与你的起点匹配起来。"
+          ],
+          [
+            "One real order on a real phone beats any setting.",
+            "在真手机上下一单真实的订单，胜过调整任何设置。"
+          ],
+          [
+            "Checkouts rarely break on their own. Something changed.",
+            "结账页面很少会无缘无故坏掉，一定是有什么地方变了。"
+          ]
+        ],
+        "grammar": [
+          [
+            "It's usually where the answer is.",
+            "关系副词 where 引导表语从句",
+            "It's usually where the answer is."
+          ],
+          [
+            "One real order on a real phone beats any setting.",
+            "动名词短语作主语",
+            "One real order on a real phone beats any setting."
+          ]
+        ]
+      }
+    ]
   }
 ]
